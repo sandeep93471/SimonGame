@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A browser-based version of the classic 80s hand-held memory game">
+    <title>Simon Game - Memory Challenge</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Simon Game</h1>
+            <p class="subtitle">Remember the sequence and achieve victory!</p>
+        </header>
+
+        <main class="game-board">
+            <!-- Game Console -->
+            <div class="simon-console">
+                <!-- Color Pads -->
+                <div class="color-pads">
+                    <!-- Top Row -->
+                    <div class="pad-container top-left">
+                        <button class="color-pad green" data-color="0" aria-label="Green pad" tabindex="0"></button>
+                    </div>
+                    <div class="pad-container top-right">
+                        <button class="color-pad red" data-color="1" aria-label="Red pad" tabindex="0"></button>
+                    </div>
+                    
+                    <!-- Bottom Row -->
+                    <div class="pad-container bottom-left">
+                        <button class="color-pad yellow" data-color="2" aria-label="Yellow pad" tabindex="0"></button>
+                    </div>
+                    <div class="pad-container bottom-right">
+                        <button class="color-pad blue" data-color="3" aria-label="Blue pad" tabindex="0"></button>
+                    </div>
+                </div>
+
+                <!-- Control Panel -->
+                <div class="control-panel">
+                    <div class="panel-inner">
+                        <!-- Logo -->
+                        <div class="logo">
+                            <h2>simon<span class="registered">®</span></h2>
+                        </div>
+
+                        <!-- Display and Controls -->
+                        <div class="controls-row">
+                            <!-- Score Display -->
+                            <div class="display-container">
+                                <div class="display-label">Count</div>
+                                <div class="display" aria-live="polite" aria-label="Current score">
+                                    <span id="score">--</span>
+                                </div>
+                            </div>
+
+                            <!-- Start Button -->
+                            <button class="control-btn start-btn" id="startBtn" aria-label="Start game">
+                                <span>Start</span>
+                            </button>
+
+                            <!-- Strict Mode -->
+                            <div class="strict-container">
+                                <div class="strict-label">Strict</div>
+                                <button class="control-btn strict-btn" id="strictBtn" aria-label="Toggle strict mode">
+                                    <span class="led" id="strictLed"></span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Power Switch -->
+                        <div class="power-switch-container">
+                            <span class="power-label off">OFF</span>
+                            <label class="power-switch" aria-label="Power switch">
+                                <input type="checkbox" id="powerSwitch">
+                                <span class="slider"></span>
+                            </label>
+                            <span class="power-label on">ON</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="info">
+                <p>Classic 80s memory game - Reach score of 20 to win!</p>
+                <p class="instructions">
+                    <strong>How to play:</strong> Watch the sequence, then repeat it by clicking the colored pads.
+                    <br>
+                    <strong>Strict Mode:</strong> One mistake and you start over from the beginning!
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
